@@ -1,0 +1,5 @@
+npm install sweetalert2
+npm install @supabase/supabase-js
+
+crudsupabase
+crudsupabase
